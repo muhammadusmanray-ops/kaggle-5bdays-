@@ -1,0 +1,6 @@
+{
+  "name": "B2B Lead Researcher & Outreach Copywriter",
+  "description": "A multi-agent lead research and copywriting copilot built with the Google Agent Development Kit and Gemini API, featuring live search grounding and personalized email pitch drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
